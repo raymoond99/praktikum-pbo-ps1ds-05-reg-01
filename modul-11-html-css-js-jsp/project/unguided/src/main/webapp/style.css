@@ -1,0 +1,345 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: radial-gradient(circle at top left, #1e1b4b 0%, #0f172a 45%, #020617 100%);
+    color: #e2e8f0;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.dashboard-wrapper {
+    max-width: 940px;
+    margin: 0 auto;
+}
+
+/* 1. Judul utama rata tengah */
+.hero-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.eyebrow-tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #00ffcc;
+    background: rgba(0, 255, 204, 0.12);
+    border: 1px solid rgba(0, 255, 204, 0.35);
+    padding: 4px 14px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+.hero-header h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 2.1rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #00d4ff, #00ffcc, #bb86fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.02em;
+}
+
+/* Panel Utama */
+.panel-card {
+    background: rgba(30, 41, 59, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    margin-bottom: 26px;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.section-head h2,
+.stats-card h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+.docs-pill {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #0f172a;
+    background: linear-gradient(90deg, #00d4ff, #00ffcc);
+    padding: 7px 16px;
+    border-radius: 999px;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0, 212, 255, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.docs-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 255, 204, 0.5);
+}
+
+/* 2. Tabel rapi dengan header berwarna */
+.table-responsive {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #0f172a;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 14px 16px;
+    border: 1px solid #334155;
+    text-align: center;
+}
+
+.comparison-table thead th {
+    background: linear-gradient(135deg, #1d4ed8, #4f46e5);
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.comparison-table thead tr:nth-child(2) th {
+    background: #1e3a8a;
+    color: #bae6fd;
+    font-size: 0.92rem;
+}
+
+.comparison-table tbody td:first-child {
+    text-align: left;
+    font-weight: 600;
+}
+
+.comparison-table tbody tr:not(#best-model-row):hover {
+    background-color: rgba(56, 189, 248, 0.08);
+}
+
+/* 3. Baris model terbaik: hijau muda & huruf tebal (ID selector) */
+#best-model-row {
+    background-color: #bbf7d0;
+    font-weight: bold;
+    color: #064e3b;
+}
+
+/* Kesimpulan */
+.insight-box {
+    margin-top: 22px;
+    padding: 16px 20px;
+    background: rgba(15, 23, 42, 0.65);
+    border-radius: 10px;
+    border-left: 4px solid #bb86fc;
+}
+
+.insight-box h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.05rem;
+    color: #e9d5ff;
+}
+
+.insight-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.insight-box li {
+    margin-bottom: 6px;
+}
+
+/* 4. Kata "terbaik": latar kuning & huruf miring tanpa memecah baris */
+.badge-terbaik {
+    background-color: #fde047;
+    font-style: italic;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 4px;
+    color: #422006;
+}
+
+/* Grid Bawah */
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+@media (max-width: 720px) {
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 5. Form dalam kotak berlatar abu-abu muda dengan ruang di dalam & jarak */
+.form-container {
+    background-color: #e2e8f0;
+    color: #0f172a;
+    padding: 24px;
+    margin: 4px 0;
+    border-radius: 16px;
+    border: 2px solid #94a3b8;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.form-container h2 {
+    margin: 0 0 16px 0;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #1e3a8a;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #1e293b;
+}
+
+.input-group input[type="text"],
+.input-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+.input-group input[type="text"]:focus,
+.input-group select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+.metric-fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin: 0 0 16px 0;
+    background-color: #f8fafc;
+}
+
+.metric-fieldset legend {
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 0 6px;
+    color: #1e3a8a;
+}
+
+.radio-options {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.radio-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.92rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.button-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #2563eb, #4f46e5);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+}
+
+.btn-submit:hover {
+    box-shadow: 0 6px 16px rgba(79, 70, 229, 0.5);
+}
+
+.btn-reset {
+    background-color: #ffffff;
+    color: #334155;
+    border: 1px solid #94a3b8;
+}
+
+.btn-reset:hover {
+    background-color: #f1f5f9;
+}
+
+/* Kartu Ringkasan JS */
+.stats-card {
+    background: linear-gradient(145deg, #1e293b, #0f172a);
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid rgba(187, 134, 252, 0.35);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.4);
+}
+
+.stats-card h2 {
+    margin-bottom: 16px;
+    color: #bb86fc;
+}
+
+.stat-item {
+    background: rgba(30, 41, 59, 0.9);
+    border-left: 4px solid #00d4ff;
+    padding: 14px 16px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+.stat-item:last-child {
+    margin-bottom: 0;
+    border-left-color: #03dac6;
+}
+
+.stat-item p {
+    margin: 0;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #f8fafc;
+}
