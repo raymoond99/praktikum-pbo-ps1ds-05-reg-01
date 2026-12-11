@@ -44,3 +44,15 @@ desktop.ini
 /modul-03-konsep-dasar/project/unguided/target/
 /modul-06-inheritance/project/guided/target/
 /modul-06-inheritance/project/unguided/target/
+/modul-07-abstract-dan-interface/project/guided/target/
+/modul-07-abstract-dan-interface/project/unguided/target/
+/modul-09-static-class-dan-collection/project/guided/target/
+/modul-09-static-class-dan-collection/project/unguided/target/
+/modul-10-exception/project/guided/target/
+/modul-10-exception/project/unguided/target/
+/modul-11-html-css-js-jsp/project/projectmodul11/target/
+/modul-11-html-css-js-jsp/project/unguided/target/
+/modul-12-java-servlet-dan-jdbc-pt1/project/modul12/target/
+
+tools/
+target/
